@@ -9,14 +9,14 @@ bouncycastle-api:2.30.1.86.2-310.v4655f6742752
 branch-api:2.1303.v9f3b_95dc329d
 buildtriggerbadge:343.vb_693d3ceda_44
 caffeine-api:3.3.1-214.v18eb_56b_34920
-catppuccin-theme:15.v3940ff14e600
+catppuccin-theme:41.v94ea_99734846
 checks-api:441.v54e82638ca_71
-chocolate-theme:10.vb_1b_05a_02e2b_d
+chocolate-theme:23.ve559a_e749379
 cloud-stats:423.v63f017a_f582c
 cloudbees-bitbucket-branch-source:937.4.0
 cloudbees-folder:6.1107.v31f8955765c8
 cloudbees-jenkins-advisor:412.v9d1e9d6a_f428
-coverage:4.3640.v57241c4d1a_6a_
+coverage:4.3648.v5e77ec1a_a_664
 command-launcher:144.vb_6cb_566c6c04
 commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
@@ -26,7 +26,7 @@ copyartifact:805.v9d1393350780
 credentials:1521.v1e4763284417
 credentials-binding:728.v902a_273b_8947
 customizable-header:330.v8a_8d87511ea_1
-dark-theme:717.vd6f7d06b_3fa_7
+dark-theme:718.ve3a_e9f46de71
 data-tables-api:2.3.8-1647.vb_492e141cc87
 design-library:497.v273d9d8c28fe
 display-url-api:2.226.vff1391f4a_9c4
@@ -59,7 +59,7 @@ jaxb:2.3.9-143.v5979df3304e6
 jdk-tool:105.v6cc391d48d4c
 jersey2-api:2.48-180.ve47b_264f849b_
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
-jnr-posix-api:3.2.8-230.v137a_18d87c13
+jnr-posix-api:3.2.9-234.vb_cc6781d9b_04
 job-dsl:3752.vb_199526b_20c3
 jsch:0.2.16-95.v3eecb_55fa_b_78
 junit:1466.v0643b_53583d2
@@ -91,7 +91,7 @@ scm-api:732.v830c71a_cfed3
 scm-filter-branch-pr:264.v39ce4f34d572
 script-security:1436.1438.v3dc5ef7d16f2
 snakeyaml-api:2.7-152.vc672728cf536
-solarized-theme:45.vd9fe0fc81ec5
+solarized-theme:46.ve8d0b_28b_7283
 sse-gateway:1.29
 ssh-agent:433.v9e73d67c3f74
 ssh-credentials:372.va_250881b_08cd
