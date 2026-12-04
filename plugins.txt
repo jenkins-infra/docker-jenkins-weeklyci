@@ -13,7 +13,7 @@ catppuccin-theme:44.vb_1b_a_4dc5d1e7
 checks-api:441.v54e82638ca_71
 chocolate-theme:23.ve559a_e749379
 cloud-stats:423.v63f017a_f582c
-cloudbees-bitbucket-branch-source:937.4.0
+cloudbees-bitbucket-branch-source:938.0.0
 cloudbees-folder:6.1107.v31f8955765c8
 cloudbees-jenkins-advisor:412.v9d1e9d6a_f428
 coverage:4.3656.v4dcd9f3b_9d61
@@ -40,7 +40,7 @@ forensics-api:4.1977.v0f55b_7ee93a_4
 git:5.11.0
 git-client:6.7.1
 git-forensics:4.2557.v2c7f200dfc72
-github:1.47.0
+github:1.48.0
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
 github-checks:717.v107022b_fe5fb_
@@ -103,7 +103,7 @@ timestamper:1.31
 token-macro:477.vd4f0dc3cb_cf1
 trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
-warnings-ng:13.10495.vc34e5a_cdfe11
+warnings-ng:13.10497.v65d1b_8b_eee1c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
 workflow-basic-steps:1129.v60e3c7e6654d
@@ -112,5 +112,5 @@ workflow-durable-task-step:1479.v56e587f413a_7
 workflow-job:1624.ve973eb_34e031
 workflow-multibranch:842.v3a_b_59b_57b_e6e
 workflow-scm-step:487.v41313a_96b_65d
-workflow-step-api:724.v538c2362b_dfb_
+workflow-step-api:730.vdc9cb_b_1ea_43a_
 workflow-support:1035.v6a_23b_e298a_5d
