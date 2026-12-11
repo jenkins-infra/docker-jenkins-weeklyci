@@ -1,5 +1,5 @@
-analysis-model-api:14.21.0-1046.vb_feb_1256ee9f
-ansicolor:542.v03d235fee02d
+analysis-model-api:14.22.0-1066.vb_4c7092d0579
+ansicolor:550.vea_b_2a_a_7859b_4
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
@@ -34,11 +34,11 @@ docker-commons:477.v289085a_b_6896
 durable-task:691.v5cfa_3c3da_a_03
 echarts-api:6.1.0-1321.v86c4c5114494
 extended-read-permission:92.v1b_f0c20b_75db_
-favorite:2.275.v84e8229f6164
+favorite:2.281.vb_6ff730d4fb_3
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 forensics-api:4.1977.v0f55b_7ee93a_4
 git:5.11.1
-git-client:6.7.2
+git-client:6.7.3
 git-forensics:4.2557.v2c7f200dfc72
 github:1.48.0
 github-api:1.330-492.v3941a_032db_2a_
@@ -61,7 +61,7 @@ jersey2-api:2.48-180.ve47b_264f849b_
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 jnr-posix-api:3.2.9-234.vb_cc6781d9b_04
 job-dsl:3759.v91c1108cc4dd
-jsch:0.2.16-95.v3eecb_55fa_b_78
+jsch:2.28.3-111.v10294d67b_f72
 junit:1469.v02de3db_35324
 ldap:825.v2fca_37dd5b_cb_
 mailer:534.v1b_36f5864073
