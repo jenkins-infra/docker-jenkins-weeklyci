@@ -1,5 +1,5 @@
 analysis-model-api:14.22.0-1066.vb_4c7092d0579
-ansicolor:551.v9192ce2a_1534
+ansicolor:555.ve3080cb_b_7789
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
@@ -25,14 +25,14 @@ configuration-as-code:2160.v83dd55ee0c65
 copyartifact:805.v9d1393350780
 credentials:1525.va_cb_e1fa_4cc2a_
 credentials-binding:728.v902a_273b_8947
-customizable-header:330.v8a_8d87511ea_1
+customizable-header:375.vf605ee420c9f
 dark-theme:720.vb_5f22549e48a_
 data-tables-api:2.3.8-1673.vf661a_d2c895c
 design-library:506.ve98dddf00535
 display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
-durable-task:691.v5cfa_3c3da_a_03
-echarts-api:6.1.0-1321.v86c4c5114494
+durable-task:693.v48cb_3a_dd448a_
+echarts-api:6.1.0-1392.v4a_7d145e6d11
 extended-read-permission:92.v1b_f0c20b_75db_
 favorite:2.281.vb_6ff730d4fb_3
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
@@ -49,7 +49,7 @@ groovy:537.v741a_5a_f1b_581
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
 inline-pipeline:1.0.32.vf433f2d57630
 instance-identity:203.v15e81a_1b_7a_38
-ionicons-api:94.vcc3065403257
+ionicons-api:113.ve4e1b_0b_09616
 jackson2-api:2.22.4-449.v4ee9f4ec4123
 jakarta-activation-api:2.1.4-1
 jakarta-mail-api:2.1.5-1
@@ -103,7 +103,7 @@ timestamper:1.32
 token-macro:477.vd4f0dc3cb_cf1
 trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
-warnings-ng:13.10506.v47fc1561d54f
+warnings-ng:13.10509.v9c4b_7cb_7cf88
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
 workflow-basic-steps:1129.v60e3c7e6654d
