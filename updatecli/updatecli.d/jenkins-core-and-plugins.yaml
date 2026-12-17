@@ -15,19 +15,24 @@ scms:
 
 sources:
   getCurrentDockerTagSuffix:
-    name: Get current Jenkins base image
+    name: Get current Jenkins base image tag suffix
     kind: file
     spec:
       file: ./Dockerfile
     transformers:
       - findsubmatch:
-          pattern: "FROM jenkins/jenkins:(.*)-(.*)"
+          pattern: FROM jenkins/jenkins:(.*)-(.*)
           captureindex: 2
-  getLatestJenkinsVersion:
-    kind: jenkins
-    name: Get the latest weekly Jenkins version
+  getLatestDockerRelease:
+    kind: githubrelease
+    name: Get latest docker controller release
     spec:
-      release: weekly
+      owner: jenkinsci
+      repository: docker
+      token: "{{ requiredEnv .github.token }}"
+      username: "{{ .github.username }}"
+      typefilter:
+        latest: true
     transformers:
       - addsuffix: '-{{ source "getCurrentDockerTagSuffix" }}'
   getLatestPluginsToTempFile:
@@ -36,7 +41,7 @@ sources:
     spec:
       command: |
         temp_file="$(mktemp)"
-        docker container run --rm --volume=$(pwd):/data:ro --entrypoint=bash jenkins/jenkins:{{ source "getLatestJenkinsVersion" }} \
+        docker container run --rm --volume=$(pwd):/data:ro --entrypoint=bash jenkins/jenkins:{{ source "getLatestDockerRelease" }} \
           -c 'jenkins-plugin-cli --plugin-file /data/plugins.txt --available-updates --output txt' > "${temp_file}"
         echo "${temp_file}"
   getprbody:
@@ -54,7 +59,7 @@ conditions:
   testDockerImageExists:
     name: Does the Docker Image exist on the Docker Hub?
     kind: dockerimage
-    sourceid: getLatestJenkinsVersion
+    sourceid: getLatestDockerRelease
     spec:
       image: jenkins/jenkins
       architectures:
@@ -65,7 +70,7 @@ targets:
   updateDockerfile:
     name: Update the Dockerfile with the new version
     kind: dockerfile
-    sourceid: getLatestJenkinsVersion
+    sourceid: getLatestDockerRelease
     spec:
       file: Dockerfile
       instruction:
@@ -84,7 +89,7 @@ actions:
   default:
     kind: github/pullrequest
     scmid: default
-    title: Bump Jenkins Core and/or Plugins
+    title: Bump Jenkins Core and/or plugin versions
     spec:
       description: |
         <h3>Link(s):</h3>
