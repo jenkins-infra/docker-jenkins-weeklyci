@@ -73,7 +73,7 @@ nord-theme:1.1
 pipeline-build-step:609.v509153b_3e9ed
 pipeline-github:2.8-191.cb_1a_07f10b_a_f
 pipeline-graph-analysis:254.v0f63a_a_447dca_
-pipeline-graph-view:1172.vcc121ca_83944
+pipeline-graph-view:1173.v22ce0ee9938e
 pipeline-groovy-lib:822.vc95f70dea_db_7
 pipeline-input-step:569.v0f8e151653c2
 pipeline-milestone-step:152.v6e22b_8cfc66c
